@@ -19,17 +19,14 @@ Please replace these placeholders with the specific languages, frameworks, and t
 
 Frontend: HTML5, CSS3, JavaScript
 
-Backend/Logic: Python (Flask/Django), Node.js (Express)PHP]
+Backend/Logic: PHP
 
-Database:MySQL
+Database:SQL
 
 🚀 Getting Started
 
 Follow these steps to set up and run the project locally.
 
-Prerequisites
-
-[List any required software, e.g., Python 3.x, Node.js, specific database client]
 
 Installation and Setup
 
@@ -39,31 +36,6 @@ git clone [https://github.com/Kalpit3344/book_prototype.git](https://github.com/
 cd book_prototype
 
 
-Install dependencies:
-
-# Example for a Python project
-pip install -r requirements.txt
-
-
-or
-
-# Example for a Node.js project
-npm install
-
-
-Database Setup:
-
-[Instructions for setting up the database and running migrations, if applicable.]
-
-Run the application:
-
-# Example command to start the server
-python app.py
-
-
-or
-
-npm start
 
 
 The application should now be accessible at http://localhost:[PORT_NUMBER].
