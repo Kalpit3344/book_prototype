@@ -15,8 +15,6 @@ Managing the status or inventory of books.
 
 🛠️ Technologies Used
 
-Please replace these placeholders with the specific languages, frameworks, and tools you used in your prototype.
-
 Frontend: HTML5, CSS3, JavaScript
 
 Backend/Logic: PHP
